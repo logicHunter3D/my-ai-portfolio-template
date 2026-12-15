@@ -3,7 +3,7 @@
 
 ## Problem Statement
 This project extracts technical and soft skills from job postings using Generative AI and identifies the most demanded skills for a selected job role.
-
+live link: (https://app-template-kit--44110042-aqpfqdsk59psgqn5mjchaa.streamlit.app/)
 ## Technologies Used
 - Python
 - Streamlit
