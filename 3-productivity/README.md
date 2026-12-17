@@ -11,7 +11,7 @@
 
 ## 2. Email Draft
 
-Subject: Application for Internship Opportunities – Shaik Alifin Thaj.
+**Subject**: Application for Internship Opportunities 
 Dear HR Team,
 
 I hope you are doing well.
@@ -26,7 +26,9 @@ Thank you for your time. I look forward to hearing from you.
 
 Best regards,  
 Shaik Alifin Thaj,
+
 9849283895,
+
 shaikalifinthaj28@gmail.com
 
 
