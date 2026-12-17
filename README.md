@@ -1,6 +1,10 @@
 
 # Job Posting Skill Extractor
 
+**Name:** Shaik Alifin Thaj  
+**Course:** Generative AI Campus Training – T.I.M.E. Chennai  
+
+
 ## Problem Statement
 This project extracts technical and soft skills from job postings using Generative AI and identifies the most demanded skills for a selected job role.
 live link: (https://app-template-kit--44110042-aqpfqdsk59psgqn5mjchaa.streamlit.app/)
