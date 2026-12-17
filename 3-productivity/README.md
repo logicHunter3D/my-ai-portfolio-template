@@ -26,9 +26,7 @@ Thank you for your time. I look forward to hearing from you.
 
 Best regards,  
 Shaik Alifin Thaj,
-
 9849283895,
-
 shaikalifinthaj28@gmail.com
 
 
